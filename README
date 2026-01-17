@@ -1,0 +1,57 @@
+# 📊 Fakturační Skladovací Systém - Moderní full-stack webová aplikace pro správu faktur, skladu a klientů. Vytvořeno s FastAPI backendem a React frontendem.
+
+## Backend
+- **FastAPI** - Moderní Python web framework
+- **SQLAlchemy** - ORM pro práci s databází
+- **SQLite** - Lehká databáze (snadno přenositelná na PostgreSQL)
+- **Pydantic** - Validace dat a typová kontrola
+
+## Frontend
+- **React 19** - UI knihovna
+- **Vite** - Build tool
+- **React Router** - Routing
+- **Tailwind CSS** - Utility-first CSS framework
+- **Lucide React** - Moderní ikony
+- **Axios** - HTTP klient
+
+## 📋 Funkce
+
+## ✅ Klienti
+- Vytváření, úprava a mazání klientů
+- Evidence kontaktních údajů (IČO, DIČ, email, telefon, adresa)
+- Vyhledávání klientů
+- Historie faktur pro každého klienta
+
+## ✅ Produkty
+- Správa produktů a služeb
+- Sledování skladových zásob
+- Nastavení minimálního stavu skladu
+- Upozornění na nízký stav
+- Ceny a jednotky
+
+## ✅ Faktury
+- Vytváření faktur s automatickým číslovníkem
+- Přidávání položek na fakturu
+- Výpočet DPH
+- Stavy faktury (Koncept, Odesláno, Zaplaceno, Po splatnosti, Zrušeno)
+- Sledování plateb
+- Automatické snížení stavu skladu při vytvoření faktury
+
+## ✅ Sklad
+- Evidence skladových pohybů (Příjem, Výdej, Inventura)
+- Aktuální stavy skladu
+- Historie všech pohybů
+- Upozornění na nízký stav
+
+## ✅ Reporty & Statistiky
+- **📊 Analytický dashboard** - Přehled klíčových ukazatelů výkonnosti a stavu podniku
+- **📊 Interaktivní graf tržeb** (měsíční přehled za posledních 6 měsíců)
+- Reporty tržeb (celkové, zaplacené, nezaplacené)
+- Report hodnoty skladu
+- Top 5 klientů podle tržeb
+- Top 5 nejprodávanějších produktů
+
+## ✅ Export a Tisk
+- **📄 Export faktur do PDF**
+- Profesionální PDF šablona s položkami, DPH a mezisoučty
+- Jednoklikové stahování faktur
